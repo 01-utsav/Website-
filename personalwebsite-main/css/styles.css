@@ -1,14 +1,14 @@
 /* Modern dark portfolio styles with blue/red design system, glassmorphism, and responsive layout */
 :root{
   /* Neutral backgrounds and text */
-  --bg: #05060a; /* deep black */
-  --surface: rgba(255,255,255,0.04);
-  --muted: #9aa4b2; /* neutral gray for muted text */
-  --fg: #e6eef8;
+  --bg: #2E2E2E; /* deep black */
+  --surface: rgb(237, 0, 0);
+  --muted: #F4F4F4; /* neutral gray for muted text */
+  --fg: #dfe5ec;
 
  /* Brand colors - single shades only */
- --brand-blue: #2563EB; /* primary brand blue */
- --brand-red: #DC2626;  /* primary brand red */
+ --brand-blue: #0ea3e7; /* primary brand blue */
+ --brand-red: #9c1313;  /* primary brand red */
 
  /* Map legacy tokens to single-brand shades for compatibility */
  --blue-900: var(--brand-blue);
@@ -47,7 +47,7 @@ body{
 
 /* Top scroll progress */
 #scroll-progress{position:fixed;left:0;right:0;top:0;height:6px;z-index:9999;background:transparent}
-#scroll-progress .progress-bar{height:100%;width:0;background:var(--brand-blue);box-shadow:0 6px 18px rgba(0,0,0,0.25);border-radius:0 0 8px 8px}
+#scroll-progress .progress-bar{height:25%;width:0;background:var(--brand-blue);box-shadow:0 6px 18px rgba(0,0,0,0.25);border-radius:0 0 8px 8px}
 
 /* Background canvas */
 .bg-canvas{display:none !important}
