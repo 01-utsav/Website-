@@ -207,15 +207,7 @@
     });
   })();
 
-  // Custom branded cursor removed for a minimal, human-crafted design.
-  // Use the native browser cursor to preserve accessibility and reduce visual clutter.
-  (function noopCustomCursor(){ /* no-op */ })();
-
-  // Blobs/parallax removed — background decorative motion disabled for a minimal design
-  (function noopBlobs(){ /* no-op */ })();
-
-  // Decorative particles disabled — prefer a clean, static background for a handcrafted feel
-  (function noopParticles(){ /* no-op */ })();
+  // Unused noop functions have been removed as part of code cleanup
 
   // Header shrink on scroll & scroll-top button
   (function headerAndTop(){
@@ -314,37 +306,85 @@
 
   // Contact form handling (keeps original behavior but with small UX improvements)
   const form = qs('#contact-form');
-  if(form){
-    form.addEventListener('submit', function(e){
+  if (form) {
+    const statusEl = qs('#form-status', form);
+
+    const setStatus = (message, type) => {
+      if (!statusEl) return;
+      statusEl.textContent = message;
+      statusEl.classList.toggle('success', type === 'success');
+      statusEl.classList.toggle('error', type === 'error');
+      statusEl.hidden = false;
+    };
+
+    const clearStatus = () => {
+      if (!statusEl) return;
+      statusEl.textContent = '';
+      statusEl.hidden = true;
+      statusEl.classList.remove('success', 'error');
+    };
+
+    form.addEventListener('submit', async function (e) {
       e.preventDefault();
-      const name = qs('#name', form).value.trim();
-      const email = qs('#email', form).value.trim();
-      const message = qs('#message', form).value.trim();
-      if(!name || !email || !message){
-        alert('Please fill all fields before sending.');
+      clearStatus();
+
+      const nameInput = qs('#name', form);
+      const emailInput = qs('#email', form);
+      const messageInput = qs('#message', form);
+
+      // Clear previous error styles
+      [nameInput, emailInput, messageInput].forEach(el => { if (el) el.style.borderColor = ''; });
+
+      const name = nameInput ? nameInput.value.trim() : '';
+      const email = emailInput ? emailInput.value.trim() : '';
+      const message = messageInput ? messageInput.value.trim() : '';
+
+      let hasError = false;
+
+      if (!name) { if (nameInput) nameInput.style.borderColor = 'var(--brand-red)'; hasError = true; }
+      if (!message) { if (messageInput) messageInput.style.borderColor = 'var(--brand-red)'; hasError = true; }
+
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!email || !emailOk) { if (emailInput) emailInput.style.borderColor = 'var(--brand-red)'; hasError = true; }
+
+      if (hasError) {
+        setStatus('Please correct the highlighted fields before sending.', 'error');
         return;
       }
-      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-      if(!emailOk){ alert('Please enter a valid email address.'); return; }
 
-      // small success animation on button
       const submitBtn = qs('button[type="submit"]', form);
-      if(submitBtn){
-        submitBtn.setAttribute('disabled','true');
-        const orig = submitBtn.textContent;
+      const buttonLabel = submitBtn ? submitBtn.textContent : '';
+      if (submitBtn) {
+        submitBtn.setAttribute('disabled', 'true');
         submitBtn.textContent = 'Sending...';
-        setTimeout(()=>{
-          submitBtn.textContent = 'Sent ✓';
-          submitBtn.style.transform = 'scale(1.02)';
-          setTimeout(()=>{ submitBtn.removeAttribute('disabled'); submitBtn.textContent = orig; submitBtn.style.transform=''; }, 1200);
-        }, 700);
       }
-      form.reset();
+
+      try {
+const response = await fetch(form.action || '/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, email, message }),
+        });
+
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) {
+          throw new Error(data.error || 'Unable to send message.');
+        }
+
+        setStatus('Message sent successfully. I will get back to you soon.', 'success');
+        form.reset();
+      } catch (err) {
+        setStatus(err.message || 'Unable to send the message. Please try again later.', 'error');
+      } finally {
+        if (submitBtn) {
+          submitBtn.removeAttribute('disabled');
+          submitBtn.textContent = buttonLabel;
+        }
+      }
     });
   }
 
-  // GSAP morphing disabled to keep the layout calm and handcrafted
-  (function noopGsapMorph(){ /* no-op */ })();
+
 
   // Entrance animation on load (Motion One fallback)
   window.addEventListener('load', function(){

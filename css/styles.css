@@ -195,6 +195,9 @@ body.motion-off .brand-mark, body.motion-off .hero-title, body.motion-off .why-c
 .contact-form input:focus,.contact-form textarea:focus{box-shadow:0 6px 20px rgba(37,99,235,0.06);transform:translateY(-2px)}
 .contact-form label{font-size:0.9rem;color:var(--muted)}
 .form-note{font-size:0.85rem;color:var(--muted);margin-top:8px}
+.form-status{font-size:0.95rem;line-height:1.6;margin-top:8px;color:#cbd5e1}
+.form-status.success{color:#7dd3fc}
+.form-status.error{color:#fca5a5}
 .socials{display:flex;gap:12px;margin-top:16px}
 .socials a{color:var(--muted);text-decoration:none;border:1px solid rgba(255,255,255,0.02);padding:8px 10px;border-radius:8px;background:rgba(37,99,235,0.02)}
 

@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Your Name - Full Stack Developer / Designer. Creative, modern portfolio showcasing projects, experience, and services." />
-  <meta name="author" content="Your Name" />
+  <meta name="description" content="Utsav Ghimire - Full Stack Developer / Designer from Nepal. Creative, modern portfolio showcasing projects, experience, and services." />
+  <meta name="author" content="Utsav Ghimire" />
   <title>Utsav Ghimire — Full Stack Developer / Designer</title>
-  <link rel="icon" href="assets/img/Utsav_avatar.JPG" />
+  <meta property="og:title" content="Utsav Ghimire — Full Stack Developer / Designer" />
+  <meta property="og:description" content="Portfolio of Utsav Ghimire, a Full Stack Developer from Nepal building modern web experiences." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/img/Utsav_avatar.webp" />
   <link rel="stylesheet" href="css/styles.css" />
   <meta name="robots" content="index,follow">
 </head>
@@ -58,11 +61,11 @@
         </div>
 
         <aside class="hero-card" aria-label="Profile">
-          <div class="profile-portrait" role="img" aria-label="Profile image of Your Name">
-            <img src="assets/img/Utsav_avatar.JPG" alt="Your Name avatar" />
+          <div class="profile-portrait" role="img" aria-label="Profile image of Utsav Ghimire">
+            <img src="assets/img/Utsav_avatar.webp" alt="Utsav Ghimire developer avatar" />
           </div>
           <div class="profile-info">
-            <h3>Hi, I'm Your Name</h3>
+            <h3>Hi, I'm Utsav Ghimire</h3>
             <p>Designer & developer focused on thoughtful, inclusive experiences. Currently open to collaboration and freelance work.</p>
             <div class="profile-actions">
               <a class="icon-btn" href="#contact" aria-label="Contact">
@@ -222,8 +225,8 @@
                 <span>Socket</span>
               </div>
               <div class="project-actions">
-                <a class="btn btn-sm" href="#" target="_blank" rel="noopener">Live Demo</a>
-                <a class="btn btn-sm btn-ghost" href="#" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">Coming Soon</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">GitHub</a>
                 <button class="btn btn-sm btn-outline project-details" data-open="project-one">Details</button>
               </div>
             </div>
@@ -243,8 +246,8 @@
                 <span>Components</span>
               </div>
               <div class="project-actions">
-                <a class="btn btn-sm" href="#" target="_blank" rel="noopener">Live Demo</a>
-                <a class="btn btn-sm btn-ghost" href="#" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">Coming Soon</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">GitHub</a>
                 <button class="btn btn-sm btn-outline project-details" data-open="project-two">Details</button>
               </div>
             </div>
@@ -264,8 +267,8 @@
                 <span>Docker</span>
               </div>
               <div class="project-actions">
-                <a class="btn btn-sm" href="#" target="_blank" rel="noopener">Live Demo</a>
-                <a class="btn btn-sm btn-ghost" href="#" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">Coming Soon</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">GitHub</a>
                 <button class="btn btn-sm btn-outline project-details" data-open="project-three">Details</button>
               </div>
             </div>
@@ -339,7 +342,7 @@
           <h2>Contact</h2>
           <p>Interested in working together? Send a message or find me on social media.</p>
 
-          <form id="contact-form" class="contact-form" novalidate>
+          <form id="contact-form" class="contact-form" action="/api/contact" method="post" novalidate>
             <label for="name">Name</label>
             <input id="name" name="name" type="text" placeholder="Your name" required />
 
@@ -350,25 +353,26 @@
             <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
 
             <button type="submit" class="btn btn-primary">Send Message</button>
-            <p class="form-note">This form is client-side only — replace with your preferred backend or service.</p>
+            <div id="form-status" class="form-status" aria-live="polite" hidden></div>
+            <p class="form-note">Your message will be delivered directly to the website owner via email.</p>
           </form>
 
           <div class="socials">
-            <a href="#" aria-label="GitHub">GitHub</a>
-            <a href="#" aria-label="LinkedIn">LinkedIn</a>
-            <a href="#" aria-label="Twitter">Twitter</a>
+            <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">GitHub</a>
+            <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">LinkedIn</a>
+            <a href="https://twitter.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="Twitter Profile">Twitter</a>
           </div>
         </div>
 
         <aside class="contact-info">
           <div class="card">
             <h3>Email</h3>
-            <p><a href="mailto:you@example.com">you@example.com</a></p>
+            <p><a href="mailto:ghimireutsav59@gmail.com">ghimireutsav59@gmail.com</a></p>
           </div>
 
           <div class="card">
             <h3>Location</h3>
-            <p>City, Country</p>
+            <p>Nepal</p>
           </div>
 
           <div class="card">
@@ -382,7 +386,7 @@
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div>© <span id="year"></span> Your Name. All rights reserved.</div>
+      <div>© <span id="year"></span> Utsav Ghimire. All rights reserved.</div>
       <div class="footer-links">
         <a href="#privacy">Privacy</a>
         <a href="#terms">Terms</a>
