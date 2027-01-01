@@ -1,25 +1,39 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Utsav Ghimire - Full Stack Developer / Designer from Nepal. Creative, modern portfolio showcasing projects, experience, and services." />
+  <meta name="description"
+    content="Utsav Ghimire - Full Stack Developer / Designer from Nepal. Creative, modern portfolio showcasing projects, experience, and services." />
   <meta name="author" content="Utsav Ghimire" />
-  <title>Utsav Ghimire — Full Stack Developer / Designer</title>
+  <title>Utsav Ghimire — Softare Developer/ Tester </title>
+
+  <!-- Open Graph Meta Tags for social media sharing -->
   <meta property="og:title" content="Utsav Ghimire — Full Stack Developer / Designer" />
-  <meta property="og:description" content="Portfolio of Utsav Ghimire, a Full Stack Developer from Nepal building modern web experiences." />
+  <meta property="og:description"
+    content="Portfolio of Utsav Ghimire, a Full Stack Developer from Nepal building modern web experiences." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="assets/img/Utsav_avatar.webp" />
   <link rel="stylesheet" href="css/styles.css" />
   <meta name="robots" content="index,follow">
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div id="scroll-progress" aria-hidden="true"><div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div></div>
 
+<body>
+  <!-- Accessibility: Keyboard navigation bypass link -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Global Top Scroll Progress Tracker (Width is updated dynamically in js/app.js) -->
+  <div id="scroll-progress" aria-hidden="true">
+    <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
+  </div>
+
+  <!-- Site Navigation Header -->
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#"><span class="brand-mark" aria-hidden="true">◉</span><span class="brand-name">Utsav Ghimire</span></a>
+      <a class="brand" href="#"><span class="brand-mark" aria-hidden="true">◉</span><span class="brand-name">Utsav
+          Ghimire</span></a>
+      <!-- Mobile hamburger navigation menu trigger button -->
       <button class="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation">
         <span class="hamburger"></span>
       </button>
@@ -33,21 +47,24 @@
     </nav>
   </header>
 
+  <!-- Main Document Content -->
   <main id="main">
-    <!-- Hero -->
+    <!-- Hero Section: Introduction, CTA actions, and profile details card -->
     <section class="hero" id="home" aria-label="Hero">
 
       <div class="container hero-grid">
         <div class="hero-content">
           <h1 class="hero-title">Utsav Ghimire</h1>
           <p class="hero-subtitle">Full Stack Developer / Designer</p>
-          <p class="hero-desc">Building delightful, accessible, and high-performance web experiences. Crafting elegant interfaces and robust systems with a design-first approach.</p>
+          <p class="hero-desc">Building delightful, accessible, and high-performance web experiences. Crafting elegant
+            interfaces and robust systems with a design-first approach.</p>
 
           <div class="hero-cta">
             <a class="btn btn-primary" href="#projects">View Projects</a>
             <a class="btn btn-ghost" href="#contact">Contact Me</a>
           </div>
 
+          <!-- Hero stat values (animated upward from zero on viewport entry in js/app.js) -->
           <div class="hero-stats" aria-hidden="true">
             <div class="stat">
               <strong>8+</strong>
@@ -66,7 +83,8 @@
           </div>
           <div class="profile-info">
             <h3>Hi, I'm Utsav Ghimire</h3>
-            <p>Designer & developer focused on thoughtful, inclusive experiences. Currently open to collaboration and freelance work.</p>
+            <p>Designer & developer focused on thoughtful, inclusive experiences. Currently open to collaboration and
+              freelance work.</p>
             <div class="profile-actions">
               <a class="icon-btn" href="#contact" aria-label="Contact">
                 Contact
@@ -80,18 +98,20 @@
       </div>
     </section>
 
-    <!-- About -->
+    <!-- About Section: Details developer's bio, skills bars, and technologies catalog -->
     <section class="section" id="about" aria-label="About me">
       <div class="container section-grid">
         <div class="about-text">
           <h2>About Me</h2>
-          <p>I blend design and engineering to create polished products. Comfortable across the stack: React, Node.js, databases, and modern design systems. Passionate about accessible UI and performance.</p>
+          <p>I blend design and engineering to create polished products. Comfortable across the stack: React, Node.js,
+            databases, and modern design systems. Passionate about accessible UI and performance.</p>
           <p>My approach is collaborative, data-informed, and focused on long-term maintainability.</p>
 
           <a class="btn btn-outline" href="#contact">Let's Talk</a>
         </div>
 
         <div class="about-cards">
+          <!-- Skills list: skill-bar fills up dynamically using its data-level attribute -->
           <div class="card skill-card">
             <h3>Skills</h3>
             <div class="skills">
@@ -114,6 +134,7 @@
             </div>
           </div>
 
+          <!-- Technologies tags collection -->
           <div class="card tech-card">
             <h3>Technologies</h3>
             <div class="tech-grid">
@@ -131,16 +152,18 @@
       </div>
     </section>
 
-    <!-- Why Me -->
+    <!-- Why Me Section: Interactive panel that highlights various value propositions -->
     <section class="section dark-section why-section" id="why" aria-label="Why choose me">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">Why Me</span>
           <h2>Why choose a creative engineer with a storyteller's mindset.</h2>
-          <p class="section-lead">This is more than polished visuals—it's a mindset built for growth, clarity, and premium digital experiences.</p>
+          <p class="section-lead">This is more than polished visuals—it's a mindset built for growth, clarity, and
+            premium digital experiences.</p>
         </div>
 
         <div class="why-grid">
+          <!-- Value proposition toggles (triggers panel details changes in js/app.js) -->
           <div class="why-cards">
             <button class="why-card active" data-focus="strategy" type="button">
               <span class="why-icon">1</span>
@@ -172,12 +195,14 @@
             </button>
           </div>
 
+          <!-- Content display card linked to the active value toggle above -->
           <aside class="why-panel card">
             <div class="why-panel-header">
               <span class="why-badge">Focused outcome</span>
               <h3 class="why-detail-title">Strategic clarity</h3>
             </div>
-            <p class="why-panel-copy">I pair product thinking with elegant execution so every experience feels intentional and memorable.</p>
+            <p class="why-panel-copy">I pair product thinking with elegant execution so every experience feels
+              intentional and memorable.</p>
             <div class="impact-grid">
               <div class="impact-metric">
                 <span class="metric-value">+46%</span>
@@ -204,14 +229,14 @@
       </div>
     </section>
 
-    <!-- Projects -->
+    <!-- Projects Section: Displays key development & design work -->
     <section class="section dark-section" id="projects" aria-label="Projects showcase">
       <div class="container">
         <h2>Selected Projects</h2>
         <p class="section-lead">A selection of work combining design and engineering.</p>
 
         <div class="projects-grid">
-          <!-- Project card 1 -->
+          <!-- Project card 1: data-project matches the demo database key in js/app.js -->
           <article class="project-card" data-project="project-one" tabindex="0">
             <div class="project-media" aria-hidden="true">
               <div class="media-placeholder">App UI</div>
@@ -225,8 +250,10 @@
                 <span>Socket</span>
               </div>
               <div class="project-actions">
-                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">Coming Soon</a>
-                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">GitHub</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true"
+                  style="opacity: 0.5; cursor: not-allowed;">Coming Soon</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true"
+                  style="opacity: 0.5; cursor: not-allowed;">GitHub</a>
                 <button class="btn btn-sm btn-outline project-details" data-open="project-one">Details</button>
               </div>
             </div>
@@ -246,8 +273,10 @@
                 <span>Components</span>
               </div>
               <div class="project-actions">
-                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">Coming Soon</a>
-                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">GitHub</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true"
+                  style="opacity: 0.5; cursor: not-allowed;">Coming Soon</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true"
+                  style="opacity: 0.5; cursor: not-allowed;">GitHub</a>
                 <button class="btn btn-sm btn-outline project-details" data-open="project-two">Details</button>
               </div>
             </div>
@@ -267,8 +296,10 @@
                 <span>Docker</span>
               </div>
               <div class="project-actions">
-                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">Coming Soon</a>
-                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true" style="opacity: 0.5; cursor: not-allowed;">GitHub</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true"
+                  style="opacity: 0.5; cursor: not-allowed;">Coming Soon</a>
+                <a class="btn btn-sm btn-ghost" href="javascript:void(0)" aria-disabled="true"
+                  style="opacity: 0.5; cursor: not-allowed;">GitHub</a>
                 <button class="btn btn-sm btn-outline project-details" data-open="project-three">Details</button>
               </div>
             </div>
@@ -277,7 +308,7 @@
       </div>
     </section>
 
-    <!-- Experience / Education -->
+    <!-- Experience / Education Section: Historical career progression timeline -->
     <section class="section" id="experience" aria-label="Experience and education">
       <div class="container">
         <h2>Experience & Education</h2>
@@ -286,7 +317,8 @@
             <div class="timeline-date">2023 - Present</div>
             <div class="timeline-body">
               <h3>Senior Developer — Company XYZ</h3>
-              <p>Led front-end architecture and mentored engineers. Built scalable component systems and improved performance.</p>
+              <p>Led front-end architecture and mentored engineers. Built scalable component systems and improved
+                performance.</p>
             </div>
           </div>
 
@@ -309,7 +341,7 @@
       </div>
     </section>
 
-    <!-- Services -->
+    <!-- Services Section: List of offerings -->
     <section class="section dark-section" id="services" aria-label="Services">
       <div class="container">
         <h2>Services</h2>
@@ -335,7 +367,7 @@
       </div>
     </section>
 
-    <!-- Contact -->
+    <!-- Contact Section: Form submits client-side payload to /api/contact -->
     <section class="section" id="contact" aria-label="Contact">
       <div class="container contact-grid">
         <div class="contact-card">
@@ -358,9 +390,12 @@
           </form>
 
           <div class="socials">
-            <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">GitHub</a>
-            <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">LinkedIn</a>
-            <a href="https://twitter.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="Twitter Profile">Twitter</a>
+            <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer"
+              aria-label="GitHub Profile">GitHub</a>
+            <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn Profile">LinkedIn</a>
+            <a href="https://twitter.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer"
+              aria-label="Twitter Profile">Twitter</a>
           </div>
         </div>
 
@@ -384,6 +419,7 @@
     </section>
   </main>
 
+  <!-- Site Footer -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>© <span id="year"></span> Utsav Ghimire. All rights reserved.</div>
@@ -394,7 +430,7 @@
     </div>
   </footer>
 
-  <!-- Project detail modal -->
+  <!-- Project Detail Overlay Modal: Populated and animated dynamically in js/app.js -->
   <div id="proj-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel" role="document" tabindex="-1">
@@ -411,10 +447,12 @@
     </div>
   </div>
 
-  <!-- Scroll to top -->
+  <!-- Accessibility Scroll-to-Top Button -->
   <button id="scroll-top" class="scroll-top" aria-label="Scroll to top">↑</button>
 
+  <!-- Script Declarations: Motion One provides CSS-variable animations; app.js runs custom client behaviors -->
   <script src="https://cdn.jsdelivr.net/npm/@motionone/dom@1.6.0/dist/motion.min.js" defer></script>
   <script src="js/app.js" defer></script>
 </body>
+
 </html>

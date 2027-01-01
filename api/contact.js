@@ -1,18 +1,32 @@
+/**
+ * @file api/contact.js
+ * @description Vercel Serverless Function that handles contact form submissions.
+ * It validates input payloads and forwards messages to the owner via SMTP.
+ */
+
 const nodemailer = require('nodemailer');
 const dotenv = require('dotenv');
 
+// Load environment variables for local testing
 dotenv.config();
 
+/**
+ * Initializes and returns a Nodemailer SMTP transporter.
+ * Reads SMTP server settings from environment variables.
+ * @returns {import('nodemailer').Transporter|null} The transporter instance, or null if unconfigured.
+ */
 function getSmtpTransporter() {
   const host = process.env.SMTP_HOST;
   const port = Number(process.env.SMTP_PORT || 587);
   const user = process.env.SMTP_USER;
   const pass = process.env.SMTP_PASS;
 
+  // Strict check for required SMTP credentials
   if (!host || !user || !pass) {
     return null;
   }
 
+  // Secure connection if port is 465 or SMTP_SECURE is explicitly true
   const secure = process.env.SMTP_SECURE === 'true' || port === 465;
   return nodemailer.createTransport({
     host,
@@ -22,6 +36,11 @@ function getSmtpTransporter() {
   });
 }
 
+/**
+ * Escapes HTML characters to prevent simple XSS injections in HTML-formatted emails.
+ * @param {string} value - The raw string to escape.
+ * @returns {string} The HTML-safe string.
+ */
 function escapeHtml(value) {
   return String(value)
     .replace(/&/g, '&amp;')
@@ -31,13 +50,20 @@ function escapeHtml(value) {
     .replace(/'/g, '&#39;');
 }
 
+/**
+ * Main serverless request handler.
+ * Validates request payload and triggers SMTP transmission.
+ */
 module.exports = async (req, res) => {
+  // Enforce POST method
   if (req.method !== 'POST') {
     res.status(405).json({ error: 'Method not allowed. Use POST.' });
     return;
   }
 
   const { name, email, message } = req.body || {};
+
+  // Payload validations
   if (!name || !email || !message) {
     res.status(400).json({ error: 'Name, email, and message are required.' });
     return;
@@ -48,6 +74,7 @@ module.exports = async (req, res) => {
     return;
   }
 
+  // Basic regex check for RFC 5322 email validation
   if (typeof email !== 'string' || email.length > 100 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     res.status(400).json({ error: 'Email is invalid, too long, or poorly formatted.' });
     return;
@@ -58,6 +85,7 @@ module.exports = async (req, res) => {
     return;
   }
 
+  // Recipient email configuration check
   if (!process.env.CONTACT_EMAIL) {
     res.status(500).json({ error: 'Server contact email is not configured.' });
     return;
@@ -69,12 +97,13 @@ module.exports = async (req, res) => {
     return;
   }
 
+  // Derive sender address (fallback to SMTP user or fallback host-based address)
   const fromAddress = process.env.FROM_EMAIL || process.env.SMTP_USER || `no-reply@${req.headers.host}`;
   const mailOptions = {
     from: fromAddress,
     to: process.env.CONTACT_EMAIL,
     subject: `New message from ${escapeHtml(name)} via your website`,
-    replyTo: email,
+    replyTo: email, // Direct replies back to the form submitter
     text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
     html: `<p><strong>Name:</strong> ${escapeHtml(name)}</p><p><strong>Email:</strong> ${escapeHtml(email)}</p><p><strong>Message:</strong></p><p>${escapeHtml(message).replace(/\n/g, '<br/>')}</p>`,
   };

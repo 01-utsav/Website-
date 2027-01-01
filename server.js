@@ -1,18 +1,30 @@
+/**
+ * @file server.js
+ * @description Local Express server for offline development and testing.
+ * Serves static assets, routes wildcard requests to index.html, and mocks the contact form endpoint.
+ */
+
 const path = require('path');
 const express = require('express');
 const nodemailer = require('nodemailer');
 const dotenv = require('dotenv');
 
+// Load settings from local configuration
 dotenv.config();
 
 const app = express();
 const port = process.env.PORT || 3000;
 const siteRoot = __dirname;
 
+// Express Middleware Setup
 app.use(express.static(siteRoot));
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 
+/**
+ * Initializes and returns a Nodemailer SMTP transporter.
+ * @returns {import('nodemailer').Transporter|null} SMTP transporter or null.
+ */
 function getSmtpTransporter() {
   const host = process.env.SMTP_HOST;
   const port = Number(process.env.SMTP_PORT || 587);
@@ -33,9 +45,14 @@ function getSmtpTransporter() {
   });
 }
 
-app.post(['/contact','/api/contact'], async (req, res) => {
+/**
+ * Mapped POST endpoint for contact form submissions.
+ * Handles both '/contact' and '/api/contact' to match client fetches.
+ */
+app.post(['/contact', '/api/contact'], async (req, res) => {
   const { name, email, message } = req.body || {};
 
+  // Form Field Validations (Aligned with production serverless checks)
   if (!name || !email || !message) {
     return res.status(400).json({ error: 'Name, email, and message are required.' });
   }
@@ -63,6 +80,9 @@ app.post(['/contact','/api/contact'], async (req, res) => {
 
   const fromAddress = process.env.FROM_EMAIL || process.env.SMTP_USER || `no-reply@${req.hostname}`;
 
+  /**
+   * Escapes HTML content for safe inclusion in the email template.
+   */
   const escapeHtml = (value) =>
     String(value)
       .replace(/&/g, '&amp;')
@@ -89,10 +109,12 @@ app.post(['/contact','/api/contact'], async (req, res) => {
   }
 });
 
+// Wildcard routing fallback to support SPA routing (routes all remaining GET requests to index.html)
 app.get('*', (req, res) => {
   res.sendFile(path.join(siteRoot, 'index.html'));
 });
 
+// Start Express Server
 app.listen(port, () => {
   console.log(`Website server running at http://localhost:${port}`);
 });
