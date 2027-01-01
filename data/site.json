@@ -1,0 +1,45 @@
+{
+  "siteName": "Utsav Ghimire",
+  "title": "Utsav Ghimire — Backend Software Engineer",
+  "description": "Software Engineer specializing in backend development, API engineering, PostgreSQL databases, automation, and application security.",
+  "canonicalUrl": "https://utsabghimire.com.np",
+  "themeDefault": "light",
+  "allowThemeToggle": true,
+  "language": "en",
+  "locale": "en_US",
+  "heroTagline": "Building systems. Solving problems. Engineering ideas into reality.",
+  "navigation": [
+    { "label": "About", "href": "#about" },
+    { "label": "Skills", "href": "#skills" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Experience", "href": "#experience" },
+    { "label": "System Lab", "href": "#utsav-os" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "sections": {
+    "services": {
+      "enabled": false,
+      "note": "Set enabled to true when you are ready to publicly offer contract services."
+    },
+    "testimonials": {
+      "enabled": false,
+      "note": "Add verified quotes to data/testimonials.json and set enabled to true to display."
+    },
+    "showExperimentalProjects": true
+  },
+  "placeholders": [
+    "[ADD_EMAIL]",
+    "[ADD_GITHUB_URL]",
+    "[ADD_LINKEDIN_URL]",
+    "[ADD_PROFILE_PHOTO]",
+    "[ADD_COMPANY_NAME]",
+    "[CONFIRM_EMPLOYMENT_START_DATE]",
+    "[ADD_PROJECT_SCREENSHOTS]",
+    "[ADD_REPOSITORY_URL]",
+    "[ADD_URL]",
+    "[VERIFY_URL]",
+    "[FILL IN]",
+    "[ADD_CERTIFICATIONS]",
+    "[ADD_TESTIMONIALS]"
+  ]
+}

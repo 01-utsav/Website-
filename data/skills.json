@@ -1,0 +1,91 @@
+{
+  "note": "Skills are grouped by practical domain without fabricated proficiency percentages. Edit the optional 'level' field if you want to display confirmed experience labels.",
+  "categories": [
+    {
+      "id": "languages",
+      "name": "Programming languages",
+      "items": [
+        { "name": "Python", "level": null },
+        { "name": "JavaScript", "level": null },
+        { "name": "TypeScript", "level": null },
+        { "name": "C", "level": null }
+      ]
+    },
+    {
+      "id": "backend",
+      "name": "Backend development",
+      "items": [
+        { "name": "FastAPI", "level": null },
+        { "name": "REST API development", "level": null },
+        { "name": "CRUD operations", "level": null },
+        { "name": "API architecture", "level": null },
+        { "name": "Backend application development", "level": null },
+        { "name": "Authentication and authorization", "level": null },
+        { "name": "Automation", "level": null }
+      ]
+    },
+    {
+      "id": "databases",
+      "name": "Databases and Python tooling",
+      "items": [
+        { "name": "PostgreSQL", "level": null },
+        { "name": "Supabase", "level": null },
+        { "name": "SQLAlchemy", "level": null },
+        { "name": "Alembic", "level": null },
+        { "name": "psycopg", "level": null },
+        { "name": "Python Typer", "level": null },
+        { "name": "Uvicorn", "level": null },
+        { "name": "uv", "level": null },
+        { "name": "pip", "level": null }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security concepts",
+      "items": [
+        { "name": "Password hashing", "level": null },
+        { "name": "Role-Based Access Control", "level": null },
+        { "name": "API key authentication", "level": null },
+        { "name": "Application security", "level": null },
+        { "name": "Cybersecurity report generation", "level": null }
+      ]
+    },
+    {
+      "id": "testing",
+      "name": "Testing",
+      "items": [
+        { "name": "Pytest", "level": null },
+        { "name": "Manual testing", "level": null },
+        { "name": "Functional testing", "level": null },
+        { "name": "Automated API testing", "level": null },
+        { "name": "Integration testing", "level": null }
+      ]
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend development",
+      "items": [
+        { "name": "React", "level": null },
+        { "name": "HTML", "level": null },
+        { "name": "CSS", "level": null },
+        { "name": "Vanilla JavaScript", "level": null },
+        { "name": "Tailwind CSS", "level": null },
+        { "name": "shadcn/ui", "level": null }
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "Development tools",
+      "items": [
+        { "name": "Git", "level": null },
+        { "name": "GitHub", "level": null },
+        { "name": "VS Code", "level": null },
+        { "name": "Vercel", "level": null },
+        { "name": "Cloudflare DNS", "level": null },
+        { "name": "Linux", "level": null },
+        { "name": "Windows", "level": null },
+        { "name": "Kali Linux", "level": null }
+      ]
+    }
+  ]
+}

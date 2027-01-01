@@ -1,2 +1,15 @@
-node_modules/
 .env
+.env.*
+!.env.example
+.vercel/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+data/contact_inbox.db
+.DS_Store

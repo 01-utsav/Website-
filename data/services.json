@@ -1,0 +1,30 @@
+{
+  "enabled": false,
+  "items": [
+    {
+      "id": "backend-api-dev",
+      "title": "Backend API development",
+      "description": "Designing and implementing REST APIs, CRUD endpoints, and backend services using Python and FastAPI."
+    },
+    {
+      "id": "python-app-dev",
+      "title": "Python application development",
+      "description": "Building structured Python applications, utilities, and installable Typer CLI tools."
+    },
+    {
+      "id": "database-management",
+      "title": "Database design and management",
+      "description": "Modeling relational schemas, configuring migrations with Alembic, and maintaining PostgreSQL databases."
+    },
+    {
+      "id": "backend-automation",
+      "title": "Backend automation",
+      "description": "Automating repetitive workflows, structured file processing, and report generation pipelines."
+    },
+    {
+      "id": "api-testing",
+      "title": "API testing",
+      "description": "Writing automated and integration tests with Pytest alongside manual and functional verification."
+    }
+  ]
+}

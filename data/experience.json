@@ -1,0 +1,36 @@
+[
+  {
+    "id": "current-software-engineer",
+    "role": "Software Engineer",
+    "company": null,
+    "companyPlaceholder": "[ADD_COMPANY_NAME]",
+    "industry": "Cybersecurity Industry",
+    "employmentType": "Contract / Freelance",
+    "period": "Current role (3–6 months)",
+    "periodPlaceholder": "[CONFIRM_EMPLOYMENT_START_DATE]",
+    "current": true,
+    "responsibilities": [
+      "Designing and developing REST APIs with CRUD operations using Python and FastAPI",
+      "Managing PostgreSQL databases, setup, maintenance, and migrations",
+      "Implementing password hashing, Role-Based Access Control (RBAC), and API key workflows",
+      "Developing cybersecurity-related report generation functionality",
+      "Performing manual, automated, and integration API testing with Pytest",
+      "Collaborating with backend developers, project managers, and clients to maintain existing applications and ship new features"
+    ],
+    "technologies": ["Python", "FastAPI", "PostgreSQL", "Pytest", "RBAC"]
+  },
+  {
+    "id": "efox-qa-engineer",
+    "role": "QA Engineer",
+    "company": "EFox Services",
+    "industry": "Software Services",
+    "employmentType": "QA Engineering",
+    "period": "May 2026",
+    "current": false,
+    "responsibilities": [
+      "Performed manual and functional testing across application workflows",
+      "Tested a Nepali cooperative administration application"
+    ],
+    "technologies": ["Manual testing", "Functional testing"]
+  }
+]

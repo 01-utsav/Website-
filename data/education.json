@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bca-pokhara",
+    "degree": "Bachelor of Computer Applications (BCA)",
+    "institution": "Camad College, Pokhara University",
+    "period": "Second year (latest supplied status)",
+    "details": [
+      "Full scholarship recipient"
+    ]
+  },
+  {
+    "id": "plus-two-kmc",
+    "degree": "Higher Secondary Education (+2)",
+    "institution": "KMC",
+    "period": "Graduated 2023",
+    "details": [
+      "Management with Computer Science",
+      "GPA: 3.48"
+    ]
+  }
+]

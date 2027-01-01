@@ -1,0 +1,64 @@
+{
+  "name": "Utsav Ghimire",
+  "monogram": "UG",
+  "title": "Software Engineer",
+  "specialization": "Backend Software Engineering",
+  "employmentType": "Contract / Freelance",
+  "currentExperience": "3–6 months in current software engineering role",
+  "industry": "Cybersecurity",
+  "positioning": "Software Engineer specializing in backend development, API engineering, database management, automation, and application security.",
+  "bio": "Software Engineer specializing in backend development, API engineering, and database management. Interested in building secure, scalable backend systems, automation tools, and practical software products. Currently exploring the intersection of backend engineering and cybersecurity.",
+  "shortBio": "Backend-focused Software Engineer building APIs, PostgreSQL data models, and automation tooling in the cybersecurity industry.",
+  "aboutParagraphs": [
+    "My work focuses on the server side of software: designing REST APIs with Python and FastAPI, modeling relational data in PostgreSQL, implementing authentication and role-based access control, and verifying behavior through Pytest and integration testing.",
+    "Alongside my current contract engineering role in the cybersecurity industry, I am completing a Bachelor of Computer Applications (BCA) at Camad College, Pokhara University, on a full scholarship. Previously, I worked as a QA Engineer at EFox Services testing a Nepali cooperative administration application.",
+    "Over more than two years of general web development, I have built and deployed web projects, handled hosting and domain management, and led the Camad Media & Marketing Club as President. My current projects explore backend education (Backend Playground) and system-oriented portfolio interfaces (Utsav.os)."
+  ],
+  "engineeringInterests": [
+    "Backend API design and FastAPI architecture",
+    "Relational schema design, migrations, and query reliability in PostgreSQL",
+    "Application security, RBAC, password hashing, and API key flows",
+    "Automated testing, integration verification, and CLI tooling",
+    "Practical developer education and system observability"
+  ],
+  "photo": null,
+  "photoPlaceholder": "[ADD_PROFILE_PHOTO]",
+  "location": "Nepal",
+  "availability": "Contract / Freelance",
+  "contact": {
+    "email": "ghimireutsav59@gmail.com",
+    "emailHref": "mailto:ghimireutsav59@gmail.com"
+  },
+  "socialLinks": [
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "[YOUR LINKEDIN URL]"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": "[YOUR GITHUB URL]"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "url": "[YOUR INSTAGRAM URL]"
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "url": "[YOUR FACEBOOK URL]"
+    },
+    {
+      "id": "x",
+      "label": "X (Twitter)",
+      "url": "[YOUR X PROFILE URL]"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "url": "mailto:ghimireutsav59@gmail.com"
+    }
+  ]
+}

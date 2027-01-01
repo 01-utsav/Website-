@@ -1,0 +1,13 @@
+{
+  "include": ["app", "cli", "tests"],
+  "exclude": ["unslop", ".pytest_cache", "__pycache__"],
+  "extraPaths": ["."],
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Windows",
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "extraPaths": ["."]
+    }
+  ]
+}

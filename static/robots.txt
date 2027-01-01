@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/contact
+
+Sitemap: https://utsabghimire.com.np/sitemap.xml

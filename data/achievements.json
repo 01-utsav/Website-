@@ -1,0 +1,37 @@
+[
+  {
+    "id": "pokhara-scholarship",
+    "title": "Full scholarship recipient",
+    "context": "Pokhara University — Camad College (BCA)",
+    "status": "completed",
+    "statusLabel": "Completed"
+  },
+  {
+    "id": "camad-club-president",
+    "title": "President, Camad Media & Marketing Club",
+    "context": "Student leadership role at Camad College",
+    "status": "completed",
+    "statusLabel": "Verified role"
+  },
+  {
+    "id": "careerlink-deployment",
+    "title": "CAREERLINK NEPAL deployed",
+    "context": "Four-person team academic project connecting students across faculties",
+    "status": "completed",
+    "statusLabel": "Deployed"
+  },
+  {
+    "id": "backend-playground-progress",
+    "title": "Backend Playground foundation",
+    "context": "Architecture documentation, database schema, Alembic initial migration, and local FastAPI server",
+    "status": "ongoing",
+    "statusLabel": "Ongoing"
+  },
+  {
+    "id": "utsav-os-progress",
+    "title": "Utsav.os portfolio system",
+    "context": "Six-module backend-inspired portfolio built with FastAPI",
+    "status": "ongoing",
+    "statusLabel": "Ongoing"
+  }
+]
